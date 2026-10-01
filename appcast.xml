@@ -3,6 +3,31 @@
     <channel>
         <title>Foundation</title>
         <item>
+            <title>0.6.3</title>
+            <pubDate>Thu, 01 Oct 2026 00:33:37 +0000</pubDate>
+            <link>https://foundation.trychroma.com</link>
+            <sparkle:version>36796110769</sparkle:version>
+            <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# v0.6.3 (2026-10-01)
+
+Signed and notarized Release build of Foundation for macOS arm64.
+
+Defaults to production (`https://foundation.trychroma.com`). Uses the saved default CLI profile.
+
+Includes a bundled `foundation` CLI at `Foundation.app/Contents/Resources/foundation` (same version as this Mac release).
+
+## Opening the app
+
+Open the `.dmg` and drag `Foundation.app` onto Applications. Direct downloads should open normally (Developer ID + notarized).
+
+## Changes
+
+* [ENH](foundation-core,cli): Price onboarding chunks from the server price card (#502)]]></description>
+            <enclosure url="https://install.foundation/mac/foundation-mac-v0.6.3_darwin_arm64.dmg" length="27072794" type="application/octet-stream" sparkle:edSignature="ei4U2vUjCIgndp3Rl0mqrW05IT+yY85VOlO3ogsQDjYGMQODFuxxtphx9+pcw4qBxFcY0jDaTY9JX59jSTL1CQ=="/>
+        </item>
+        <item>
             <title>0.6.2</title>
             <pubDate>Wed, 09 Sep 2026 17:13:52 +0000</pubDate>
             <link>https://foundation.trychroma.com</link>
@@ -58,37 +83,6 @@ Open the `.dmg` and drag `Foundation.app` onto Applications. Direct downloads sh
 * [BUG](mac): Probe stored key before restore (#489)
 * [ENH](foundation-core): Backfill rate $0.025/chunk (#487)]]></description>
             <enclosure url="https://install.foundation/mac/foundation-mac-v0.6.1_darwin_arm64.dmg" length="26917988" type="application/octet-stream" sparkle:edSignature="0k6nVRqaCaKVEU4KoPVKPYGUIFk5HTTj3mA7tEH0e77vPWEOHO+5WOZfj9YZvnasrVUuOdRRC3sZDOO/WH7sCA=="/>
-        </item>
-        <item>
-            <title>0.6.0</title>
-            <pubDate>Thu, 27 Aug 2026 17:01:56 +0000</pubDate>
-            <link>https://foundation.trychroma.com</link>
-            <sparkle:version>33095565944</sparkle:version>
-            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# v0.6.0 (2026-08-27)
-
-Signed and notarized Release build of Foundation for macOS arm64.
-
-Defaults to production (`https://foundation.trychroma.com`). Uses the saved default CLI profile.
-
-Includes a bundled `foundation` CLI at `Foundation.app/Contents/Resources/foundation` (same version as this Mac release).
-
-## Opening the app
-
-Open the `.dmg` and drag `Foundation.app` onto Applications. Direct downloads should open normally (Developer ID + notarized).
-
-## Changes
-
-* [BUG](mac): Let an empty backfill plan apply (#485)
-* [TST](sync-client): Fix upload-cap peak over-count flake (#483)
-* [ENH](coding-agent): Add a local pipeline report (#484)
-* [ENH](mac): Expose the backfill plan over the bridge (#477)
-* [ENH](coding-agent): Enforce per-repo backfill cutoffs (#476)
-* [ENH](coding-agent): Add backfill budget planner (#480)
-* [ENH](coding-agent): Clean session traces (#479)]]></description>
-            <enclosure url="https://install.foundation/mac/foundation-mac-v0.6.0_darwin_arm64.dmg" length="26914235" type="application/octet-stream" sparkle:edSignature="qF1e2kP3GZ+HfrVY5UDVYoav5UvH2M9rJDcFCyxYCLQDV/vxQEmMMvXiNdlvWUego9usqw9O3KefWAYqQYRFDg=="/>
         </item>
     </channel>
 </rss>
