@@ -1,50 +1,20 @@
-# Foundation — release mirror
+# Foundation — release mirror (discontinued)
 
-Public distribution point for prebuilt **Foundation** binaries:
+**Foundation has been discontinued.** Chroma no longer offers Foundation, does
+not accept new workspaces, and publishes no new releases. The Mac app's
+in-app updater (Sparkle) now finds no updates, and the Foundation service the
+app and CLI connect to is being shut down.
 
-- **CLI** (`foundation`) — `foundation-cli-v*` releases
-- **Mac app** (`Foundation.app`) — `foundation-mac-v*` releases
+Do not install Foundation. If you already have it, quit `Foundation.app` and
+move it from Applications to the Trash.
 
-Source is **closed** and is built in a private Chroma repository. This repository
-contains **only compiled release artifacts** — it is not the source. Releases here
-are published automatically by CI on each tagged build.
+The binaries attached to the
+[Releases](https://github.com/chroma-core/foundation-releases/releases) page are
+kept only as a historical record. They are not supported.
 
-## Install
-
-Download the latest Mac app from https://install.foundation (or the
-[Releases](https://github.com/chroma-core/foundation-releases/releases) page).
-Open the disk image and drag `Foundation.app` onto Applications.
-
-The CLI ships inside the app at `Contents/Resources/foundation`.
-
-## Downloads (manual)
-
-Prebuilt binaries are attached to each entry on the
-[Releases](https://github.com/chroma-core/foundation-releases/releases) page.
-
-CLI release assets are named:
-
-```
-foundation-cli-v<version>_<os>_<arch>.tar.gz
-foundation-cli-v<version>_<os>_<arch>.tar.gz.sha256
-```
-
-Mac app release assets are named:
-
-```
-Foundation-<version>-arm64.zip
-Foundation-<version>-arm64.zip.sha256
-```
-
-Verify a CLI download before use:
-
-```sh
-shasum -a 256 -c foundation-cli-v<version>_<os>_<arch>.tar.gz.sha256
-tar -xzf foundation-cli-v<version>_<os>_<arch>.tar.gz
-./foundation version
-```
+Questions: contact Chroma support at https://www.trychroma.com.
 
 ---
 
-© Chroma. All rights reserved. These binaries are provided for use with Chroma
+© Chroma. All rights reserved. These binaries were provided for use with Chroma
 products; the source is not distributed under an open-source license.
